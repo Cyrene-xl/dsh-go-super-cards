@@ -1,0 +1,67 @@
+{
+  "name": "dsh-super-cards",
+  "version": "0.1.0",
+  "description": "dsh-go native cards: let the assistant answer with cards (metrics, charts, tables, timelines, pie) instead of long Markdown.",
+  "type": "module",
+  "main": "lib/index.js",
+  "files": [
+    "lib",
+    "assets",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-go",
+    "plugin",
+    "cards",
+    "dsh-ui"
+  ],
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "卡片工坊",
+      "en": "Card studio"
+    },
+    "icon": "table",
+    "assets": "assets",
+    "contributes": {
+      "composer.tools": [
+        {
+          "id": "cards-open",
+          "label": {
+            "zh": "卡片",
+            "en": "Cards"
+          },
+          "icon": "table",
+          "panel": "cards"
+        }
+      ],
+      "panels": [
+        {
+          "id": "cards",
+          "title": {
+            "zh": "卡片工坊",
+            "en": "Card studio"
+          },
+          "icon": "table",
+          "placement": [
+            "chat.panel",
+            "features",
+            "session.tab"
+          ]
+        }
+      ]
+    }
+  }
+}

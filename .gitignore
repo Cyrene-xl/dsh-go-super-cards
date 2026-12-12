@@ -1,0 +1,8 @@
+node_modules/
+*.log
+.DS_Store
+assets/*.jpg
+assets/*.png
+assets/*.jpeg
+assets/*.webp
+assets/*.gif
