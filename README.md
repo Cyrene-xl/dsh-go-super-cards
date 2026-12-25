@@ -1,4 +1,4 @@
-# dsh-super-cards
+# dsh-go-super-cards
 
 给 **dsh-go** 手机 App 用的原生卡片插件：让助手用卡片回答，而不是一大段 Markdown。
 
@@ -8,13 +8,13 @@
 
 ```sh
 # 本地目录
-dsh plugin --profile web add /path/to/dsh-super-cards
+dsh plugin --profile web add /path/to/dsh-go-super-cards
 
 # 或从 GitHub
 dsh plugin --profile web add github:Cyrene-xl/dsh-go-super-cards
 ```
 
-> 注意：npm 上 `dsh-super-cards` 这个包名已被另一个项目占用，暂未发布 npm 版；要用 npm 得先改名（例如 scoped 包名），README 和安装命令需同步修改。
+> 注意：npm 上的 `dsh-go-super-cards` 还没发布（名字目前可用）；想先装就直接用上面的 GitHub 地址。
 >
 > 兼容性：0.1.1 起要求 DSH `^0.3.0-rc.2`；0.1.0 只支持 0.2.x。
 

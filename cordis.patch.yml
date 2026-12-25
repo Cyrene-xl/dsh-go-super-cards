@@ -1,4 +1,4 @@
 # id: any unique id; name: must equal "name" in package.json.
 - insert:
-    - id: dsh-super-cards
-      name: dsh-super-cards
+    - id: dsh-go-super-cards
+      name: dsh-go-super-cards
