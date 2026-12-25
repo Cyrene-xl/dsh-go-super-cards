@@ -11,7 +11,7 @@
 dsh plugin --profile web add /path/to/dsh-super-cards
 
 # 或从 GitHub
-dsh plugin --profile web add github:Cyrene-xl/dsh-super-cards
+dsh plugin --profile web add github:Cyrene-xl/dsh-go-super-cards
 ```
 
 > 注意：npm 上 `dsh-super-cards` 这个包名已被另一个项目占用，暂未发布 npm 版；要用 npm 得先改名（例如 scoped 包名），README 和安装命令需同步修改。
