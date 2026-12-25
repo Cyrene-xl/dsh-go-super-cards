@@ -10,10 +10,13 @@
 # 本地目录
 dsh plugin --profile web add /path/to/dsh-super-cards
 
-# 或从 npm / GitHub
-dsh plugin --profile web add dsh-super-cards
-dsh plugin --profile web add github:you/dsh-super-cards
+# 或从 GitHub
+dsh plugin --profile web add github:Cyrene-xl/dsh-super-cards
 ```
+
+> 注意：npm 上 `dsh-super-cards` 这个包名已被另一个项目占用，暂未发布 npm 版；要用 npm 得先改名（例如 scoped 包名），README 和安装命令需同步修改。
+>
+> 兼容性：0.1.1 起要求 DSH `^0.3.0-rc.2`；0.1.0 只支持 0.2.x。
 
 装完在 dsh-go 里重启一次引擎（设置 → 引擎 → 重启），模型工具和面板才会加载。
 

@@ -1,6 +1,6 @@
 {
   "name": "dsh-super-cards",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "dsh-go native cards: let the assistant answer with cards (metrics, charts, tables, timelines, pie) instead of long Markdown.",
   "type": "module",
   "main": "lib/index.js",
@@ -20,7 +20,7 @@
     "dsh-ui"
   ],
   "engines": {
-    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+    "dsh": "^0.3.0-rc.2"
   },
   "dsh": {
     "bundle": {
